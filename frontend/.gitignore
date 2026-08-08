@@ -1,0 +1,43 @@
+# Local chat data
+framework/data/chats/
+framework/data/history.json
+framework/data/memory.json
+
+# Flutter generated/local files
+frontend/.dart_tool/
+frontend/build/
+
+# Unused Flutter platforms
+frontend/android/
+frontend/ios/
+frontend/linux/
+frontend/macos/
+frontend/web/
+
+# Flutter generated files
+frontend/windows/flutter/ephemeral/
+
+# Local AI models
+models/*.gguf
+models/*.bin
+models/*.safetensors
+models/*.pt
+models/*.pth
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log

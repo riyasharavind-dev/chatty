@@ -1,0 +1,92 @@
+# ============================================================
+# PYTHON
+# ============================================================
+
+venv/
+.venv/
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ============================================================
+# ENVIRONMENT / SECRETS
+# ============================================================
+
+.env
+.env.*
+!.env.example
+
+# ============================================================
+# FLUTTER / DART
+# ============================================================
+
+frontend/.dart_tool/
+frontend/build/
+
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+
+frontend/.pub-cache/
+
+# ============================================================
+# IDE
+# ============================================================
+
+.idea/
+.vscode/
+*.iml
+
+# ============================================================
+# GENERATED FLUTTER FILES
+# ============================================================
+
+frontend/windows/flutter/ephemeral/
+
+# ============================================================
+# LOCAL AI MODELS
+# ============================================================
+
+models/*.gguf
+models/*.bin
+models/*.safetensors
+models/*.pt
+models/*.pth
+models/*.onnx
+
+# ============================================================
+# PYTHON DATA / LOCAL USER DATA
+# ============================================================
+
+framework/data/history.json
+framework/data/chats.json
+framework/data/memory.json
+
+# ============================================================
+# LOGS
+# ============================================================
+
+*.log
+
+# ============================================================
+# OS
+# ============================================================
+
+.DS_Store
+Thumbs.db
+
+
+# Local framework data
+framework/data/
+
+# Flutter platforms not currently used
+frontend/android/
+frontend/ios/
+frontend/linux/
+frontend/macos/
+frontend/web/

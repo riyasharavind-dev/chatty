@@ -1,0 +1,6 @@
+# Framework v1.0
+
+# No external dependencies required.
+
+# Future runtime:
+# llama-cpp-python
